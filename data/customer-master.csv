@@ -1,0 +1,6 @@
+# Customer Master — loaded by G3-M5 DbInitLoader
+# CUSTOMER_ID,NAME,EMAIL,TYPE,TRADING_ACCOUNT,MAX_ORDER_VALUE
+CUST001,Alice Johnson,alice@example.com,RETAIL,ACC-001,100000
+CUST002,Bob Smith,bob@example.com,RETAIL,ACC-002,50000
+INST001,Hedge Fund Alpha,ops@hfalpha.com,INSTITUTIONAL,ACC-100,10000000
+MM001,MarketMaker One,mm1@trading.com,MARKET_MAKER,ACC-200,50000000
